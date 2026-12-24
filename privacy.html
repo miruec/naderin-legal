@@ -1,0 +1,84 @@
+# Privacy Policy
+
+Last updated: December 25, 2026
+
+## What we store
+
+To make the bots work, we keep some data per server. Here's the full list.
+
+**Server settings**
+- Which channels are set for monitor, leaderboard, suggestions, and moderation logs
+- Which role is set as the moderator role
+- Language preference and embed color
+- Leaderboard sorting preference (duration or users)
+
+**Monitored bots**
+- The bot IDs you've added to the monitor
+- Their labels, categories, sort order, and whether they're enabled or hidden
+
+**Voice tracking**
+- Which voice categories are being tracked
+- Active room info: channel ID, category ID, when the room started, peak and current human count
+
+**Moderation data (Rin)**
+- Warnings: who was warned, who warned them, the reason, a case ID, and when it happened
+- Moderation logs: action type, target, moderator, reason, optional extra info (like timeout duration), case ID, timestamp
+- Ignored channels, roles, and users
+- AFK status and reminders — these stay in memory only and disappear when the bot restarts
+
+**Message content**
+- Rin reads messages to spot commands starting with `rin!` or `r!`. Messages are processed on the spot and not stored, except:
+  - Suggestion text you submit via `rin!suggest` (it becomes an embed in the suggestion channel)
+  - Reasons moderators type when running moderation commands
+- Nadeshiko only works through slash commands, so it doesn't read regular messages.
+
+## What we do with it
+
+We use this data only to run the bots' features: showing the monitor and leaderboard, remembering server settings, logging moderation actions, and delivering suggestions.
+
+We don't sell it. We don't share it with third parties. We don't use it for ads. We don't track you across servers.
+
+## Where it lives
+
+Everything sits in a SQLite database on our hosting server (X Systems Hosting).
+
+Data stays until either:
+- A server admin removes the related setting (like `/clear-monitor`, `/clear-leaderboard`, or `rin!delwarn`), or
+- You ask us to delete it.
+
+We can also wipe stored data at any time if we need to.
+
+## Who can see it
+
+Server admins and moderators can view moderation logs within their own server (using `rin!modlogs`, `rin!case`, `rin!warns`).
+
+We (the developers) can see the raw database for maintenance and support. We don't hand it to anyone else.
+
+## Want your data gone?
+
+Reach out on the support server or through the support link:
+- https://discord.com/invite/9kySRBeMbp
+- https://sociabuzz.com/miruno1
+
+We'll process it within a reasonable time.
+
+## Kids
+
+The bots aren't meant for anyone below Discord's minimum age in their country. If we find out we've stored data from someone underage, we'll remove it. Let us know if that happens.
+
+## Security
+
+Data lives on a server we control. We take reasonable steps to protect it, but nothing is perfectly secure. Use the bots at your own risk.
+
+## Changes
+
+If we change this policy in a meaningful way, we'll announce it on the support server. Continuing to use the bots after that means you're okay with the new version.
+
+## Contact
+
+Support server: https://discord.com/invite/9kySRBeMbp
+Support link: https://sociabuzz.com/miruno1
+
+---
+
+Initial's Project is an independent project. Not affiliated with Discord Inc.
