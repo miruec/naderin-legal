@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Initial's Project</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card: #ffffff;
+    --text: #1f2328;
+    --muted: #59636e;
+    --line: #d8dee4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    padding: 32px 16px;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 32px 28px;
+  }
+  h1 { font-size: 1.6rem; margin: 0 0 6px; }
+  h2 { font-size: 1.1rem; margin: 28px 0 8px; }
+  p { margin: 8px 0; }
+  .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+  a { color: #0969da; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    max-width: 760px;
+    margin: 16px auto 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: December 25, 2026</p>
+
+  <h2>What we store</h2>
+  <p>To make the bots work, we keep some data per server. Here's the full list.</p>
+
+  <h2>Server settings</h2>
+  <p>Which channels are set for monitor, leaderboard, suggestions, and moderation logs. Which role is set as the moderator role. Language preference and embed color. Leaderboard sorting preference (duration or users).</p>
+
+  <h2>Monitored bots</h2>
+  <p>The bot IDs you've added to the monitor, their labels, categories, sort order, and whether they're enabled or hidden.</p>
+
+  <h2>Voice tracking</h2>
+  <p>Which voice categories are being tracked. Active room info: channel ID, category ID, when the room started, peak and current human count.</p>
+
+  <h2>Moderation data (Rin)</h2>
+  <p>Warnings: who was warned, who warned them, the reason, a case ID, and when it happened. Moderation logs: action type, target, moderator, reason, optional extra info (like timeout duration), case ID, timestamp. Ignored channels, roles, and users. AFK status and reminders stay in memory only and disappear when the bot restarts.</p>
+
+  <h2>Message content</h2>
+  <p>Rin reads messages to spot commands starting with <code>rin!</code> or <code>r!</code>. Messages are processed on the spot and not stored, except suggestion text you submit via <code>rin!suggest</code> and reasons moderators type when running moderation commands. Nadeshiko only works through slash commands, so it doesn't read regular messages.</p>
+
+  <h2>What we do with it</h2>
+  <p>We use this data only to run the bots' features: showing the monitor and leaderboard, remembering server settings, logging moderation actions, and delivering suggestions. We don't sell it, don't share it with third parties, don't use it for ads, and don't track you across servers.</p>
+
+  <h2>Where it lives</h2>
+  <p>Everything sits in a SQLite database on our hosting server (X Systems Hosting). Data stays until a server admin removes the related setting, you ask us to delete it, or we wipe it ourselves if needed.</p>
+
+  <h2>Who can see it</h2>
+  <p>Server admins and moderators can view moderation logs within their own server using <code>rin!modlogs</code>, <code>rin!case</code>, and <code>rin!warns</code>. We (the developers) can see the raw database for maintenance and support. We don't hand it to anyone else.</p>
+
+  <h2>Want your data gone?</h2>
+  <p>Reach out on the support server or through the support link:</p>
+  <p><a href="https://discord.com/invite/9kySRBeMbp">https://discord.com/invite/9kySRBeMbp</a></p>
+  <p><a href="https://sociabuzz.com/miruno1">https://sociabuzz.com/miruno1</a></p>
+  <p>We'll process it within a reasonable time.</p>
+
+  <h2>Kids</h2>
+  <p>The bots aren't meant for anyone below Discord's minimum age in their country. If we find out we've stored data from someone underage, we'll remove it. Let us know if that happens.</p>
+
+  <h2>Security</h2>
+  <p>Data lives on a server we control. We take reasonable steps to protect it, but nothing is perfectly secure. Use the bots at your own risk.</p>
+
+  <h2>Changes</h2>
+  <p>If we change this policy in a meaningful way, we'll announce it on the support server. Continuing to use the bots after that means you're okay with the new version.</p>
+
+  <h2>Contact</h2>
+  <p>Support server: <a href="https://discord.com/invite/9kySRBeMbp">https://discord.com/invite/9kySRBeMbp</a></p>
+  <p>Support link: <a href="https://sociabuzz.com/miruno1">https://sociabuzz.com/miruno1</a></p>
+</main>
+<footer>Initial's Project is an independent project. Not affiliated with Discord Inc.</footer>
+</body>
+</html>
